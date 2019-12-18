@@ -1,0 +1,3 @@
+U ovoj nedelji sam dodao osnovnu logiku igre. Sada povrce nasumicno padaju na svaku poziciju, i tip povrca se nasumicno bira pritom. Ako igrac uhvati bombu, izgubio je, a isto tako i ako mu ispadnu 3 povrca. Na svakih 5 ispadnutih objekata, igra se ubrzava.
+
+Cilj mi je da do sledece nedelje ulepsam igru, sada je sustina igre gotova, poboljsacu animacije i dodati lepsi prelaz kada igra postaje teza. Dodacu posebnu animaciju ako je igrac izubio jer ga je pogodila bomba(animacija eksplozije i lonac postaje crn i unisten. Po mogucnosti dodacu interfejs za igru.
