@@ -1,0 +1,1 @@
+Dodao sam graficki interfejs igri, eksploziju, restart dugme za igru i prelazak na bolje kontrole (sa A i D, na strelice levo/desno). Sledece finalne nedelje planiram da dodam koju teksturu i ulepsam interfejs koji sam uneo ove nedelje.
