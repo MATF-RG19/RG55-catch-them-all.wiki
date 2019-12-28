@@ -1,0 +1,1 @@
+U ovoj nedelji sam dodao teksture i zavrsio logiku igrice do kraja. U ovom stanju, ona je spremna da se igra.
